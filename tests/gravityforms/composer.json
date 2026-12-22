@@ -7,11 +7,10 @@
         "gravity/gravityforms": "^3.1"
     },
     "repositories": [{
-        "name": "private-packagist",
+        "name": "gravity",
         "type": "composer",
-        "url": "https://repo.packagist.com/itinerisltd/"
-    },{
-        "packagist.org": false
+        "url": "https://composer.gravity.io",
+        "only": ["gravity/*"]
     }],
     "config": {
         "platform": {

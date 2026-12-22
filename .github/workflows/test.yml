@@ -122,8 +122,8 @@ jobs:
         env:
           COMPOSER_CACHE_DIR: ${{ runner.temp }}/gravityforms-composer-cache
           COMPOSER_AUTH: >-
-            {"http-basic": {"repo.packagist.com": {"username": "token",
-            "password": "${{ secrets.PRIVATE_PACKAGIST_TOKEN }}"}}}
+            {"http-basic": {"composer.gravity.io": {"username": "${{ secrets.GRAVITY_FORMS_LICENSE_KEY }}",
+            "password": "https://itineris.co.uk/"}}}
 
       - run: composer test
 
@@ -163,8 +163,8 @@ jobs:
         env:
           COMPOSER_CACHE_DIR: ${{ runner.temp }}/gravityforms-composer-cache
           COMPOSER_AUTH: >-
-            {"http-basic": {"repo.packagist.com": {"username": "token",
-            "password": "${{ secrets.PRIVATE_PACKAGIST_TOKEN }}"}}}
+            {"http-basic": {"composer.gravity.io": {"username": "${{ secrets.GRAVITY_FORMS_LICENSE_KEY }}",
+            "password": "https://itineris.co.uk/"}}}
 
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:

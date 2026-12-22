@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "03a05bcb1593ee0ba22d382836fe3204",
+    "content-hash": "e40bab4b4bd511839672ecacf8f5672a",
     "packages": [
         {
             "name": "composer/installers",
@@ -13,13 +13,7 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/composer/installers/zipball/12fb2dfe5e16183de69e784a7b84046c43d97e8e",
                 "reference": "12fb2dfe5e16183de69e784a7b84046c43d97e8e",
-                "shasum": "",
-                "mirrors": [
-                    {
-                        "url": "https://repo.packagist.com/itinerisltd/dists/%package%/%version%/r%reference%.%type%",
-                        "preferred": true
-                    }
-                ]
+                "shasum": ""
             },
             "require": {
                 "composer-plugin-api": "^1.0 || ^2.0",
@@ -46,7 +40,7 @@
                     "Composer\\Installers\\": "src/Composer/Installers"
                 }
             },
-            "notification-url": "https://repo.packagist.com/itinerisltd/downloads/",
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -158,19 +152,12 @@
             "version": "3.2.0",
             "dist": {
                 "type": "zip",
-                "url": "https://composer.gravity.io/downloads/?plugin=gravityforms&version=3.2.0",
-                "mirrors": [
-                    {
-                        "url": "https://repo.packagist.com/itinerisltd/dists/%package%/%version%/r%reference%.%type%",
-                        "preferred": true
-                    }
-                ]
+                "url": "https://composer.gravity.io/downloads/?plugin=gravityforms&version=3.2.0"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
             },
             "type": "wordpress-plugin",
-            "notification-url": "https://repo.packagist.com/itinerisltd/downloads/",
             "time": "2026-10-20T17:53:49+00:00"
         }
     ],
